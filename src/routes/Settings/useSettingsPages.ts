@@ -58,7 +58,7 @@ const useSettingsPages = () => {
                 id: 'help',
                 label: t('SETTINGS_GROUP_HELP'),
                 pages: [
-                    ...(!platform.isMobile ? [{ id: PAGES.SHORTCUTS, icon: 'keyboard', label: t('SETTINGS_NAV_SHORTCUTS'), scope: null }] : []),
+                    ...(!platform.isMobile ? [{ id: PAGES.SHORTCUTS, icon: 'keyboard', label: t('SETTINGS_NAV_SHORTCUTS'), scope: savedScope }] : []),
                     { id: PAGES.HELP, icon: 'help', label: t('SETTINGS_NAV_HELP_AND_ABOUT'), scope: null },
                 ],
             },
